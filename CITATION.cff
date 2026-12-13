@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Federated learning IoMT testbed: experiment kit"
+authors:
+  - family-names: Miriampally
+    given-names: Venkata Raghavendra
+    affiliation: "Alliance University, Bengaluru"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT

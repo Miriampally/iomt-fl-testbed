@@ -1,0 +1,4 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+wfdb>=4.1      # only needed to load real MIT-BIH data
