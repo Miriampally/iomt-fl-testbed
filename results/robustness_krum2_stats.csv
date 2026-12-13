@@ -1,0 +1,10 @@
+a,b,n
+labelflip|0.1|krum,labelflip|0.1|fedavg,0
+labelflip|0.2|krum,labelflip|0.2|fedavg,0
+labelflip|0.3|krum,labelflip|0.3|fedavg,0
+signflip|0.1|krum,signflip|0.1|fedavg,0
+signflip|0.2|krum,signflip|0.2|fedavg,0
+signflip|0.3|krum,signflip|0.3|fedavg,0
+noise|0.1|krum,noise|0.1|fedavg,0
+noise|0.2|krum,noise|0.2|fedavg,0
+noise|0.3|krum,noise|0.3|fedavg,0
