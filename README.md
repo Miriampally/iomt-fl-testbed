@@ -63,3 +63,10 @@ supply profiles measured with `pi_client_benchmark.py` and `merge_profiles.py` v
    adaptive attacks if you claim robustness beyond these.
 7. Test run time: the quick smoke test (3 seeds x 15 rounds, synthetic) takes ~2 min; the full defaults
    (10 seeds x 50 rounds, ~1,500 beats/record) are ~30x larger - run on a laptop/server, not on the Pis.
+## Inter-patient experiments (train DS1, test DS2)
+
+python run_interpatient.py       # heterogeneity
+python run_interpatient_all.py   # privacy, poisoning, communication
+python run_rr_test.py            # RR-interval test, DS1 only
+
+Results are in results_interpatient/, results_reruns/ and results_rr/.
