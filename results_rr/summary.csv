@@ -1,0 +1,7 @@
+balanced_acc,f1,input,method,recall
+77.6,63.9,waveform,centralised,82.6
+79.5,66.4,waveform+RR,centralised,83.2
+81.5,70.4,waveform,patient,82.0
+79.8,67.8,waveform+RR,patient,80.8
+77.3,64.8,waveform,dir0.5,73.6
+73.6,60.1,waveform+RR,dir0.5,68.0
